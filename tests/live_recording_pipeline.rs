@@ -970,13 +970,17 @@ fn invalid_or_featureless_live_selections_fail_before_tracking() -> Result<()> {
 }
 
 fn command(program: PathBuf) -> Command {
-    let mut process = Command::new(program);
     #[cfg(windows)]
     {
         use std::os::windows::process::CommandExt;
+        let mut process = Command::new(program);
         process.creation_flags(0x0800_0000);
+        process
     }
-    process
+    #[cfg(not(windows))]
+    {
+        Command::new(program)
+    }
 }
 
 fn encode_person_frames(path: &Path, frames: &[RgbFrame]) -> Result<()> {

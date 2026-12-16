@@ -129,13 +129,17 @@ fn view_for_ray(ray: DVec3) -> View {
 }
 
 fn command(path: PathBuf) -> Command {
-    let mut command = Command::new(path);
     #[cfg(windows)]
     {
         use std::os::windows::process::CommandExt;
+        let mut command = Command::new(path);
         command.creation_flags(0x0800_0000);
+        command
     }
-    command
+    #[cfg(not(windows))]
+    {
+        Command::new(path)
+    }
 }
 
 fn encoded_info(path: &Path) -> Result<Value> {

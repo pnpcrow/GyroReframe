@@ -541,13 +541,17 @@ fn fitted_profile_gpu_matches_the_independently_checked_cpu_projection() -> Resu
 }
 
 fn command(program: PathBuf) -> Command {
-    let mut command = Command::new(program);
     #[cfg(windows)]
     {
         use std::os::windows::process::CommandExt;
+        let mut command = Command::new(program);
         command.creation_flags(0x0800_0000);
+        command
     }
-    command
+    #[cfg(not(windows))]
+    {
+        Command::new(program)
+    }
 }
 fn encode_gradient(path: &Path, frame: &RgbFrame) -> Result<()> {
     let mut process = command(media::tool_path("ffmpeg")?)

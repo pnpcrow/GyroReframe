@@ -42,13 +42,17 @@ pub struct MediaInfo {
 }
 
 fn command(program: impl AsRef<OsStr>) -> Command {
-    let mut cmd = Command::new(program);
     #[cfg(windows)]
     {
         use std::os::windows::process::CommandExt;
+        let mut cmd = Command::new(program);
         cmd.creation_flags(0x08000000); // CREATE_NO_WINDOW
+        cmd
     }
-    cmd
+    #[cfg(not(windows))]
+    {
+        Command::new(program)
+    }
 }
 
 /// Environment override, local portable bundle, then PATH. Never invokes a shell.

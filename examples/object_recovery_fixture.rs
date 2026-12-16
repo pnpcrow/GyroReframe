@@ -22,13 +22,17 @@ const HEIGHT: u32 = 720;
 const FRAMES: usize = 60;
 
 fn command(path: &Path) -> Command {
-    let mut command = Command::new(path);
     #[cfg(windows)]
     {
         use std::os::windows::process::CommandExt;
+        let mut command = Command::new(path);
         command.creation_flags(0x08000000);
+        command
     }
-    command
+    #[cfg(not(windows))]
+    {
+        Command::new(path)
+    }
 }
 
 struct Outputs {
