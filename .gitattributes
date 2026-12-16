@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.png binary
+*.jpg binary
+# Preserve upstream Markdown line breaks.
+third_party/object-models/*/UPSTREAM-README.md whitespace=-blank-at-eol

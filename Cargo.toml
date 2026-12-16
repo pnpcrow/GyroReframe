@@ -1,0 +1,38 @@
+[package]
+name = "gyro-reframe"
+version = "0.1.0"
+edition = "2024"
+description = "Native Insta360 reframe editor"
+license = "MIT"
+
+[features]
+default = ["gpu", "legacy-guard-curves"]
+gpu = ["dep:wgpu", "dep:pollster", "dep:bytemuck"]
+# Public generic curves recovered from vendor binaries upstream; no SDK runtime.
+# Kept under the existing feature name for build compatibility. Enabled by default.
+legacy-guard-curves = []
+
+[dependencies]
+anyhow = "1"
+serde = { version = "1", features = ["derive", "rc"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+glam = { version = "0.30", features = ["serde"] }
+eframe = { version = "0.33.3", default-features = false, features = ["default_fonts", "glow", "x11", "wayland"] }
+rfd = "0.15"
+rayon = "1.10"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+rodio = { version = "0.21.1", default-features = false, features = ["playback"] }
+wgpu = { version = "27.0.1", optional = true, default-features = false, features = ["std", "wgsl", "dx12", "vulkan"] }
+pollster = { version = "0.4", optional = true }
+bytemuck = { version = "1", optional = true, features = ["derive"] }
+# Runtime is distributed separately; missing model/DLL never prevents app startup.
+ort = { version = "=2.0.0-rc.13", default-features = false, features = ["std", "load-dynamic", "api-24", "directml"] }
+libloading = "0.9"
+
+[profile.release]
+lto = "thin"
+opt-level = 3
+
+[[bin]]
+name = "gyro-reframe"
+path = "src/main.rs"

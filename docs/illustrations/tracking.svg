@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="365" viewBox="0 0 1200 365" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">클릭 선택과 가림 뒤 재추적</title>
+  <desc id="description">주황색 돛배를 한 번 클릭하면 앵글을 기록합니다. 돛배가 앞쪽 절벽 뒤에 가려지면 마지막 앵글을 유지하며 녹화를 기다립니다. 다시 나타난 대상의 외형과 이동을 확인하면 녹화를 재개합니다.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="66" x2="0" y2="298" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1B2733"/>
+      <stop offset="1" stop-color="#131E29"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="156" y1="0" x2="156" y2="87" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2E4B61"/>
+      <stop offset="1" stop-color="#D0A08B"/>
+    </linearGradient>
+    <linearGradient id="water" x1="156" y1="83" x2="156" y2="156" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5C8594"/>
+      <stop offset="1" stop-color="#1D4257"/>
+    </linearGradient>
+    <clipPath id="firstClip"><rect x="42" y="108" width="312" height="156" rx="8"/></clipPath>
+    <clipPath id="hiddenClip"><rect x="444" y="108" width="312" height="156" rx="8"/></clipPath>
+    <clipPath id="foundClip"><rect x="846" y="108" width="312" height="156" rx="8"/></clipPath>
+    <g id="scene">
+      <path d="M0 0H312V90H0Z" fill="url(#sky)"/>
+      <circle cx="242" cy="29" r="12" fill="#FFD4A7"/>
+      <path d="M20 25H57M31 30H82M266 19H298" stroke="#DAC1B1" stroke-opacity=".3" stroke-linecap="round"/>
+      <path d="M0 69L30 44L58 65L96 24L131 66L161 47L200 76L239 46L271 63L312 39V94H0Z" fill="#5C768A"/>
+      <path d="M96 24L78 48L94 39L107 47L113 43Z" fill="#CBDAD9"/>
+      <path d="M94 39L104 84L139 90L113 43Z" fill="#3D5D73"/>
+      <path d="M0 88L27 75L54 83L78 72L111 89L147 74L181 90L216 72L248 89L282 74L312 84V98H0Z" fill="#2C5066"/>
+      <path d="M0 89H312V156H0Z" fill="url(#water)"/>
+      <path d="M9 98L27 105L54 95L78 110L111 95L147 108L181 96L216 111L248 95L282 108L308 98" stroke="#91B1B8" stroke-opacity=".17" stroke-width="5"/>
+      <path d="M18 133H53M74 145H116M232 137H271M266 124H299M17 151H40" stroke="#8CAEB8" stroke-opacity=".38" stroke-linecap="round"/>
+    </g>
+    <g id="island">
+      <path d="M137 121L145 97L145 67L160 48L181 54L192 79L198 108L218 122L203 130H154Z" fill="#263C46"/>
+      <path d="M160 48L181 54L176 82L161 94L153 121L137 121L145 97L145 67Z" fill="#4B6669"/>
+      <path d="M181 54L192 79L187 111L203 127L180 123L176 82Z" fill="#324B55"/>
+      <path d="M145 67L160 48L181 54L177 61L159 57Z" fill="#64837B"/>
+      <path d="M139 128H218M151 133H202M164 139H213" stroke="#77969C" stroke-opacity=".4" stroke-linecap="round"/>
+    </g>
+    <g id="boat">
+      <path d="M-17 29H19L11 36H-10Z" fill="#FF985D"/>
+      <path d="M-13 30H15" stroke="#FFD0A8" stroke-width="1.4"/>
+      <path d="M0 0V29" stroke="#EED8BC" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M-2 3V25H-16Z" fill="#FFB079"/>
+      <path d="M3 9V25H15Z" fill="#E7E6D3"/>
+      <path d="M-14 41H12M-7 45H17" stroke="#FFB079" stroke-opacity=".32" stroke-linecap="round"/>
+    </g>
+    <g id="target">
+      <path d="M-27 2V-6H-19M19-6H27V2M27 42V50H19M-19 50H-27V42" stroke="#66E3BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="arrow">
+      <path d="M0 0H26L20-6M26 0L20 6" stroke="#66E3BF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </defs>
+
+  <rect width="1200" height="365" rx="18" fill="#10171F"/>
+  <g font-family="'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif">
+    <text x="24" y="32" fill="#E6EEF2" font-size="20" font-weight="700">클릭 한 번으로 시작하는 추적</text>
+    <text x="1176" y="31" text-anchor="end" fill="#9BB2BF" font-size="14">선택 → 가림 → 재탐색</text>
+
+    <rect x="24.5" y="66.5" width="347" height="231" rx="14" fill="url(#panel)" stroke="#2C3D4B"/>
+    <rect x="426.5" y="66.5" width="347" height="231" rx="14" fill="url(#panel)" stroke="#675344"/>
+    <rect x="828.5" y="66.5" width="347" height="231" rx="14" fill="url(#panel)" stroke="#355B58"/>
+    <g font-size="16" font-weight="700">
+      <text x="42" y="93" fill="#DAE6EC">한 번 클릭해 선택</text>
+      <text x="444" y="93" fill="#DAE6EC">지형 뒤로 가려짐</text>
+      <text x="846" y="93" fill="#DAE6EC">같은 대상 다시 확인</text>
+    </g>
+
+    <g clip-path="url(#firstClip)">
+      <g transform="translate(42 108)">
+        <use href="#scene"/>
+        <g transform="translate(76 83)"><use href="#boat"/><use href="#target"/></g>
+        <use href="#island"/>
+      </g>
+      <circle cx="118" cy="211" r="19" stroke="#66E3BF" stroke-opacity=".23"/>
+      <circle cx="118" cy="211" r="12" stroke="#66E3BF" stroke-opacity=".45"/>
+      <circle cx="118" cy="211" r="3.5" fill="#66E3BF"/>
+      <path d="M129 217L130 243L138 236L144 247L150 244L144 233L154 231Z" fill="#EBF5F3" stroke="#18313A" stroke-width="1.5" stroke-linejoin="round"/>
+    </g>
+    <rect x="42.5" y="108.5" width="311" height="155" rx="7.5" stroke="#93B5C0" stroke-opacity=".32"/>
+
+    <use href="#arrow" transform="translate(385 186)"/>
+
+    <g clip-path="url(#hiddenClip)">
+      <g transform="translate(444 108)">
+        <use href="#scene"/>
+        <!-- The boat is fully behind the foreground cliff, never a visible match. -->
+        <g transform="translate(169 83)"><use href="#boat"/></g>
+        <use href="#island"/>
+      </g>
+      <path d="M455 126V119H464M736 119H745V127M745 245V253H736M464 253H455V245" stroke="#FFB079" stroke-opacity=".65" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="632" cy="176" r="15" fill="#15242C" fill-opacity=".78" stroke="#FFB079" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <path d="M627 174A5 5 0 1 1 637 174A5 5 0 0 1 627 174ZM636 178L640 182" stroke="#FFB079" stroke-width="1.5" stroke-linecap="round"/>
+    </g>
+    <rect x="444.5" y="108.5" width="311" height="155" rx="7.5" stroke="#FFB079" stroke-opacity=".43"/>
+
+    <use href="#arrow" transform="translate(787 186)"/>
+
+    <g clip-path="url(#foundClip)">
+      <g transform="translate(846 108)">
+        <use href="#scene"/>
+        <g transform="translate(260 83)"><use href="#boat"/><use href="#target"/></g>
+        <use href="#island"/>
+      </g>
+      <rect x="1037" y="116" width="112" height="25" rx="6" fill="#142C31"/>
+      <path d="M1046 128L1050 132L1057 124M1064 128L1068 132L1075 124" stroke="#66E3BF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="1082" y="133" fill="#B1F7DF" font-size="13">재확인</text>
+    </g>
+    <rect x="846.5" y="108.5" width="311" height="155" rx="7.5" stroke="#93B5C0" stroke-opacity=".32"/>
+
+    <g font-size="16" font-weight="700">
+      <circle cx="48" cy="282" r="4" fill="#66E3BF"/>
+      <text x="61" y="288" fill="#91F0D1">추적 녹화</text>
+      <path d="M447 277V287M453 277V287" stroke="#FFB079" stroke-width="2" stroke-linecap="round"/>
+      <text x="466" y="288" fill="#FFBE94">앵글 유지</text>
+      <text x="756" y="288" text-anchor="end" fill="#B7B5AC" font-size="14" font-weight="400">녹화 대기</text>
+      <circle cx="852" cy="282" r="4" fill="#66E3BF"/>
+      <text x="865" y="288" fill="#91F0D1">녹화 재개</text>
+      <text x="1158" y="288" text-anchor="end" fill="#A5C0CB" font-size="14" font-weight="400">외형·이동 확인</text>
+    </g>
+
+    <!-- A gap in confirmation pauses the recording, not the search for the subject. -->
+    <path d="M44 323H368M832 323H1156" stroke="#66E3BF" stroke-width="2" stroke-linecap="round"/>
+    <path d="M382 323H818" stroke="#FFB079" stroke-opacity=".72" stroke-width="1.5" stroke-dasharray="5 7" stroke-linecap="round"/>
+    <g fill="#66E3BF">
+      <path d="M59 318L64 323L59 328L54 323Z"/>
+      <path d="M207 318L212 323L207 328L202 323Z"/>
+      <path d="M355 318L360 323L355 328L350 323Z"/>
+      <path d="M845 318L850 323L845 328L840 323Z"/>
+      <path d="M993 318L998 323L993 328L988 323Z"/>
+      <path d="M1141 318L1146 323L1141 328L1136 323Z"/>
+    </g>
+    <g font-size="14" text-anchor="middle">
+      <text x="198" y="350" fill="#A9C2CD">선택한 대상의 앵글 기록</text>
+      <text x="600" y="350" fill="#E3AD88">마지막 구도를 유지하며 재탐색</text>
+      <text x="1002" y="350" fill="#A9C2CD">확인된 대상과 기록 이어가기</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="432" viewBox="0 0 1240 432" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">GyroReframe 작업 흐름</title>
+  <desc id="description">앞뒤 두 렌즈로 촬영한 산과 호수의 영상을 360도 파노라마로 연결하고, 주황색 돛배를 중심으로 16대9 영상을 리프레임하는 세 단계입니다.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="88" x2="0" y2="366" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1B2733"/>
+      <stop offset="1" stop-color="#131E29"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="157" y1="0" x2="157" y2="103" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#27435A"/>
+      <stop offset=".64" stop-color="#9B8282"/>
+      <stop offset="1" stop-color="#F4B58E"/>
+    </linearGradient>
+    <linearGradient id="water" x1="157" y1="94" x2="157" y2="157" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#587D8D"/>
+      <stop offset="1" stop-color="#183A4F"/>
+    </linearGradient>
+    <linearGradient id="lensSky" x1="0" y1="-71" x2="0" y2="71" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#35566D"/>
+      <stop offset=".48" stop-color="#C59887"/>
+      <stop offset=".5" stop-color="#688A96"/>
+      <stop offset="1" stop-color="#153A4C"/>
+    </linearGradient>
+    <radialGradient id="sunGlow">
+      <stop stop-color="#FFD7AF" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#FFB079" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="panoramaClip"><rect x="458" y="134" width="314" height="157" rx="8"/></clipPath>
+    <clipPath id="outputClip"><rect x="874" y="126" width="324" height="182.25" rx="8"/></clipPath>
+    <clipPath id="lensClip"><circle r="70"/></clipPath>
+    <g id="boat">
+      <path d="M-18 28H20L12 35H-11Z" fill="#FF985D"/>
+      <path d="M-14 29H16" stroke="#FFD0A8" stroke-width="1.5"/>
+      <path d="M0 0V28" stroke="#EED8BC" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M-2 3V24H-16Z" fill="#FFB079"/>
+      <path d="M3 9V24H15Z" fill="#E7E6D3"/>
+      <path d="M-16 39H10M-9 43H16" stroke="#FFB079" stroke-opacity=".36" stroke-linecap="round"/>
+    </g>
+    <g id="landscape">
+      <path d="M0 0H314V103H0Z" fill="url(#sky)"/>
+      <circle cx="204" cy="37" r="36" fill="url(#sunGlow)"/>
+      <circle cx="204" cy="37" r="11" fill="#FFD5A8"/>
+      <path d="M18 25H58M34 30H79M263 24H300" stroke="#D9B7A7" stroke-opacity=".36" stroke-linecap="round"/>
+      <path d="M0 83L31 56L61 75L103 38L144 75L167 60L201 82L242 43L277 68L314 50V104H0Z" fill="#566E82"/>
+      <path d="M103 38L84 64L103 56L113 64L119 58Z" fill="#C9D6D5"/>
+      <path d="M242 43L226 61L241 55L253 62Z" fill="#B8CBCF"/>
+      <path d="M103 56L110 92L145 96L119 58Z" fill="#3A596E"/>
+      <path d="M242 55L252 97L281 98L253 62Z" fill="#3A596E"/>
+      <path d="M0 96L38 77L69 91L96 79L129 100L162 85L190 101L224 86L255 100L285 81L314 95V111H0Z" fill="#2A4B60"/>
+      <path d="M0 101H314V157H0Z" fill="url(#water)"/>
+      <path d="M5 109L38 121L69 110L96 123L129 105L162 120L190 105L224 122L255 106L285 124L310 110" stroke="#7396A1" stroke-opacity=".22" stroke-width="6"/>
+      <path d="M189 105H218M197 111H211M194 117H221" stroke="#E6B391" stroke-opacity=".48" stroke-linecap="round"/>
+      <path d="M13 134H53M60 146H101M131 126H170M266 139H302M17 151H39" stroke="#97B3B8" stroke-opacity=".28" stroke-linecap="round"/>
+      <path d="M0 111L22 106L39 111L56 112L30 118L0 120Z" fill="#1E4052"/>
+      <path d="M314 122L295 118L279 126L294 130H314Z" fill="#183B4E"/>
+      <g transform="translate(230 91) scale(.78)"><use href="#boat"/></g>
+    </g>
+    <g id="connector">
+      <path d="M0 0H27L21-6M27 0L21 6" stroke="#66E3BF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </defs>
+
+  <rect width="1240" height="432" rx="18" fill="#10171F"/>
+  <path d="M24 416H1216" stroke="#23313D"/>
+  <g font-family="'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif">
+    <text x="24" y="31" fill="#E6EEF2" font-size="19" font-weight="700">두 렌즈에서, 원하는 한 장면으로</text>
+    <text x="1216" y="30" text-anchor="end" fill="#7F98A9" font-size="12" letter-spacing="2">GYROREFRAME</text>
+
+    <g font-size="14" font-weight="700">
+      <rect x="24" y="53" width="28" height="22" rx="6" fill="#253B3C"/>
+      <text x="38" y="69" text-anchor="middle" fill="#66E3BF" font-size="12">01</text>
+      <text x="62" y="69" fill="#DAE6EC">두 렌즈의 원본</text>
+      <rect x="440" y="53" width="28" height="22" rx="6" fill="#253B3C"/>
+      <text x="454" y="69" text-anchor="middle" fill="#66E3BF" font-size="12">02</text>
+      <text x="478" y="69" fill="#DAE6EC">360° 스티칭</text>
+      <rect x="856" y="53" width="28" height="22" rx="6" fill="#253B3C"/>
+      <text x="870" y="69" text-anchor="middle" fill="#66E3BF" font-size="12">03</text>
+      <text x="894" y="69" fill="#DAE6EC">리프레임과 앵글 편집</text>
+    </g>
+
+    <rect x="24.5" y="88.5" width="349" height="277" rx="14" fill="url(#panel)" stroke="#2C3D4B"/>
+    <rect x="440.5" y="88.5" width="349" height="277" rx="14" fill="url(#panel)" stroke="#2C3D4B"/>
+    <rect x="856.5" y="88.5" width="359" height="277" rx="14" fill="url(#panel)" stroke="#355B58"/>
+
+    <!-- Two independently clipped hemispheres share the same scene vocabulary. -->
+    <g transform="translate(112 209)">
+      <circle r="76" fill="#0C141D" stroke="#3B5364"/>
+      <g clip-path="url(#lensClip)">
+        <circle r="70" fill="url(#lensSky)"/>
+        <circle cx="28" cy="-31" r="10" fill="#FFD1A5"/>
+        <path d="M-80 7L-48-25L-29-5L-7-47L27-5L44-25L80 6V22H-80Z" fill="#526F84"/>
+        <path d="M-7-47L-21-22L-8-29L2-20L8-28Z" fill="#C3D4D7"/>
+        <path d="M-80 15Q-35-3 0 5Q42 15 80 1V29Q15 14-80 30Z" fill="#284E62"/>
+        <path d="M-52 37Q-3 25 46 35M-32 53Q1 45 29 50" stroke="#7197A3" stroke-opacity=".5" stroke-linecap="round"/>
+        <g transform="translate(22 15) scale(.62)"><use href="#boat"/></g>
+      </g>
+      <ellipse rx="26" ry="70" stroke="#C0E8E1" stroke-opacity=".13"/>
+      <path d="M-70 0H70" stroke="#C0E8E1" stroke-opacity=".12"/>
+      <circle r="70" stroke="#9DC0CB" stroke-opacity=".27"/>
+    </g>
+    <g transform="translate(286 209)">
+      <circle r="76" fill="#0C141D" stroke="#3B5364"/>
+      <g clip-path="url(#lensClip)">
+        <circle r="70" fill="url(#lensSky)"/>
+        <path d="M-80 8L-52-17L-29-1L5-38L39-7L57-22L80 4V24H-80Z" fill="#4C697F"/>
+        <path d="M5-38L-10-20L4-24L17-15Z" fill="#C3D4D7"/>
+        <path d="M-80 22Q-38 2 0 14Q34-1 80 14V29Q21 16-80 36Z" fill="#254B60"/>
+        <path d="M-48 42Q-5 31 49 39M-22 55Q8 49 35 54" stroke="#7197A3" stroke-opacity=".45" stroke-linecap="round"/>
+      </g>
+      <ellipse rx="26" ry="70" stroke="#C0E8E1" stroke-opacity=".13"/>
+      <path d="M-70 0H70" stroke="#C0E8E1" stroke-opacity=".12"/>
+      <circle r="70" stroke="#9DC0CB" stroke-opacity=".27"/>
+    </g>
+    <g fill="#B8CDD7" font-size="13" text-anchor="middle">
+      <text x="112" y="309">앞 렌즈</text>
+      <text x="286" y="309">뒤 렌즈</text>
+    </g>
+    <path d="M66 329H153M245 329H332" stroke="#324A59"/>
+    <path d="M184 329H190L194 322L200 337L206 325L210 329H216" stroke="#66E3BF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="199" y="352" text-anchor="middle" fill="#819CAA" font-size="12">INSV · 자이로 · 가속도</text>
+
+    <use href="#connector" transform="translate(388 224)"/>
+    <use href="#connector" transform="translate(804 224)"/>
+
+    <!-- The final picture is an exact vector crop of this panorama. -->
+    <g clip-path="url(#panoramaClip)">
+      <g transform="translate(458 134)"><use href="#landscape"/></g>
+      <path d="M536.5 134V291M615 134V291M693.5 134V291M458 212.5H772" stroke="#DBF3EE" stroke-opacity=".12" stroke-width=".7"/>
+    </g>
+    <rect x="458.5" y="134.5" width="313" height="156" rx="7.5" stroke="#97B7C1" stroke-opacity=".3"/>
+    <rect x="554" y="154" width="204" height="114.75" rx="3" fill="#66E3BF" fill-opacity=".035" stroke="#66E3BF" stroke-width="1.7"/>
+    <path d="M554 165V154H566M746 154H758V166M758 257V268.75H746M566 268.75H554V257" stroke="#C3FFE9" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="561" y="160" width="44" height="20" rx="4" fill="#142C31"/>
+    <text x="583" y="174" text-anchor="middle" fill="#8CF4D4" font-size="11" font-weight="700">16:9</text>
+    <circle cx="688" cy="248" r="5" stroke="#B1FFE4" stroke-width="1.2"/>
+    <path d="M680 248H683M693 248H696M688 240V243M688 253V256" stroke="#B1FFE4" stroke-width="1.2"/>
+    <text x="615" y="321" text-anchor="middle" fill="#C4D9E1" font-size="14">360° 안에서 원하는 장면 선택</text>
+    <text x="615" y="345" text-anchor="middle" fill="#819CAA" font-size="12">회전 · 화각 · 화면비</text>
+
+    <g clip-path="url(#outputClip)">
+      <g transform="translate(874 126) scale(1.5882352941) translate(-96 -20)"><use href="#landscape"/></g>
+    </g>
+    <rect x="874.5" y="126.5" width="323" height="181.25" rx="7.5" stroke="#9CC8C5" stroke-opacity=".45"/>
+    <text x="874" y="113" fill="#819CAA" font-size="11" letter-spacing="1">REFRAME</text>
+    <text x="1198" y="113" text-anchor="end" fill="#66E3BF" font-size="12" font-weight="700">16:9</text>
+    <path d="M893 332H1179" stroke="#37505D" stroke-width="2" stroke-linecap="round"/>
+    <path d="M902 332C946 332 964 322 1006 322S1085 342 1120 336S1156 332 1172 332" stroke="#FFB079" stroke-width="1.5" stroke-opacity=".85"/>
+    <path d="M902 326L908 332L902 338L896 332Z" fill="#66E3BF"/>
+    <path d="M1037 326L1043 332L1037 338L1031 332Z" fill="#66E3BF"/>
+    <path d="M1172 326L1178 332L1172 338L1166 332Z" fill="#66E3BF"/>
+    <text x="1036" y="354" text-anchor="middle" fill="#A8C3CE" font-size="12">앵글 키프레임</text>
+
+    <g fill="#93AAB8" font-size="13" text-anchor="middle">
+      <text x="199" y="397">촬영한 영상과 센서 정보 읽기</text>
+      <text x="615" y="397">두 반구를 하나의 공간으로 연결</text>
+      <text x="1036" y="397">대상을 담아 영상으로 내보내기</text>
+    </g>
+  </g>
+</svg>

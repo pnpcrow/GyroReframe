@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-10-19",
+  "upstream_repository": "https://github.com/opencv/opencv_zoo",
+  "upstream_revision": "47534e27c9851bb1128ccc0102f1145e27f23f98",
+  "integrity_source": "Expected model SHA256 and byte sizes are from the pinned Git LFS pointer blobs; the installation script must hash the downloaded binary independently.",
+  "models": [
+    {
+      "id": "opencv-zoo-yolox-s-2022nov-fp32",
+      "role": "object_detection",
+      "file_name": "object_detection_yolox_2022nov.onnx",
+      "upstream_directory": "models/object_detection_yolox",
+      "download_url": "https://media.githubusercontent.com/media/opencv/opencv_zoo/47534e27c9851bb1128ccc0102f1145e27f23f98/models/object_detection_yolox/object_detection_yolox_2022nov.onnx",
+      "size_bytes": 35858002,
+      "sha256": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+      "git_lfs_pointer_blob": "0a22cdd50d3c197d11509acea3ee192d18ea9ffe",
+      "license_spdx": "Apache-2.0",
+      "license_file": "yolox/LICENSE",
+      "upstream_readme_file": "yolox/UPSTREAM-README.md",
+      "license_source": "https://github.com/opencv/opencv_zoo/blob/47534e27c9851bb1128ccc0102f1145e27f23f98/models/object_detection_yolox/LICENSE",
+      "readme_source": "https://github.com/opencv/opencv_zoo/blob/47534e27c9851bb1128ccc0102f1145e27f23f98/models/object_detection_yolox/README.md",
+      "reference_wrapper": "https://github.com/opencv/opencv_zoo/blob/47534e27c9851bb1128ccc0102f1145e27f23f98/models/object_detection_yolox/yolox.py",
+      "reference_demo": "https://github.com/opencv/opencv_zoo/blob/47534e27c9851bb1128ccc0102f1145e27f23f98/models/object_detection_yolox/demo.py"
+    },
+    {
+      "id": "opencv-zoo-youtu-reid-2021nov-fp32",
+      "role": "person_appearance_embedding",
+      "file_name": "person_reid_youtu_2021nov.onnx",
+      "upstream_directory": "models/person_reid_youtureid",
+      "download_url": "https://media.githubusercontent.com/media/opencv/opencv_zoo/47534e27c9851bb1128ccc0102f1145e27f23f98/models/person_reid_youtureid/person_reid_youtu_2021nov.onnx",
+      "size_bytes": 106878407,
+      "sha256": "0579683334d4b9440221606dcb461656dd0dc64143b18f48faedaced9b4f580d",
+      "git_lfs_pointer_blob": "1e642cacda80d16a34224941a2df6aa11abe55db",
+      "license_spdx": "Apache-2.0",
+      "license_file": "youtureid/LICENSE",
+      "upstream_readme_file": "youtureid/UPSTREAM-README.md",
+      "license_source": "https://github.com/opencv/opencv_zoo/blob/47534e27c9851bb1128ccc0102f1145e27f23f98/models/person_reid_youtureid/LICENSE",
+      "readme_source": "https://github.com/opencv/opencv_zoo/blob/47534e27c9851bb1128ccc0102f1145e27f23f98/models/person_reid_youtureid/README.md",
+      "reference_wrapper": "https://github.com/opencv/opencv_zoo/blob/47534e27c9851bb1128ccc0102f1145e27f23f98/models/person_reid_youtureid/youtureid.py",
+      "reference_demo": "https://github.com/opencv/opencv_zoo/blob/47534e27c9851bb1128ccc0102f1145e27f23f98/models/person_reid_youtureid/demo.py",
+      "original_model_source": "https://github.com/ReID-Team/ReID_extra_testdata/tree/bcc4c556a1fde1fd5f774711522b23aeba4b9f2f"
+    }
+  ]
+}
